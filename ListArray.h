@@ -103,7 +103,7 @@ class ListArray : public List<T> {
         }
 
         friend std::ostream& operator<<(std::ostream &out, ListArray<T> &list) {
-            out << "[";
+            out << "List => [";
             if (list.n > 0) {
                 out << std::endl;
                 for (int i = 0; i < list.n; i++)

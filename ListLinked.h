@@ -107,7 +107,7 @@ class ListLinked : public List<T> {
         }
 
         friend std::ostream& operator<<(std::ostream &out, ListLinked<T> &list) {
-            out << "[";
+            out << "List => [";
             if (list.n > 0) {
                 out << std::endl;
                 Node<T>* aux = list.first;
